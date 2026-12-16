@@ -103,10 +103,13 @@ st.markdown(
     .atlas-title {font-size:2.5rem;line-height:1.12;font-weight:750;margin:0.3rem 0;color:inherit}
     .atlas-sub {font-size:1.05rem;color:inherit;opacity:0.78;margin:0.4rem 0 1.3rem}
     [data-testid="stMetric"] {border:1px solid #91a9b34d;border-radius:12px;padding:14px 16px}
-    </style>
-    <div class="atlas-kicker">PUBLIC DATA ATLAS</div>
-    <div class="atlas-title">Malaysia District Crime Atlas</div>
-    <div class="atlas-sub">Population-adjusted estimates from PDRM and DOSM district data</div>""",
+    </style>""",
+    unsafe_allow_html=True,
+)
+st.markdown(
+    '<div class="atlas-kicker">PUBLIC DATA ATLAS</div>'
+    '<div class="atlas-title">Malaysia District Crime Atlas</div>'
+    '<div class="atlas-sub">Population-adjusted estimates from PDRM and DOSM district data</div>',
     unsafe_allow_html=True,
 )
 

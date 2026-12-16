@@ -25,5 +25,6 @@ jobs:
           python src/ingest.py
           python src/transform.py
           python src/build_pages.py
+          git diff --exit-code -- data/processed/source_manifest.json
       - name: Run tests
         run: python -m pytest -q

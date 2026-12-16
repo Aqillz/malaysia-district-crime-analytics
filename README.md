@@ -1,6 +1,6 @@
 # Malaysia District Crime Analytics
 
-[Open the public dashboard](https://aqillz.github.io/malaysia-district-crime-analytics/)
+[Streamlit dashboard](https://malaysia-district-crime-analytics.streamlit.app/) · [GitHub Pages dashboard](https://aqillz.github.io/malaysia-district-crime-analytics/)
 
 An open data pipeline for comparing annual Malaysian district crime counts with population estimates. It reconciles PDRM police districts with DOSM administrative districts, calculates rates per 10,000 residents, and publishes interactive maps.
 
