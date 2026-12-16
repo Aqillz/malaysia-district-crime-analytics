@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Malaysia District Crime Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <p class="eyebrow">PUBLIC DATA ATLAS</p>
+      <h1>Malaysia District Crime Atlas</h1>
+      <p class="intro">Explore population-adjusted estimates from PDRM and DOSM district data.</p>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="filters" aria-label="Dashboard filters">
+      <label>Year <select id="year"></select></label>
+      <label>Crime category <select id="category">
+        <option value="assault">Violent (assault)</option><option value="property">Property</option>
+      </select></label>
+      <label>Region <select id="region"></select></label>
+      <label>State or territory <select id="state"></select></label>
+    </section>
+    <p id="status" role="status">Loading district data...</p>
+    <section class="metrics" aria-label="Selected totals">
+      <div><span>Recorded crimes</span><strong id="crimes">-</strong></div>
+      <div><span>Mapped population</span><strong id="population">-</strong></div>
+      <div><span>Rate per 10,000</span><strong id="rate">-</strong></div>
+      <div><span>Mapped groups</span><strong id="groups">-</strong></div>
+    </section>
+    <div class="visuals">
+      <section class="card">
+        <h2>District map</h2>
+        <p class="muted">Select a district for its data. Gray areas have no mapped estimate.</p>
+        <svg id="map" viewBox="0 0 1000 440" role="group" aria-label="District choropleth map"></svg>
+        <div class="legend"><span>Lower</span><i></i><span>Higher</span><span id="legend-max"></span></div>
+        <p id="detail" class="detail" aria-live="polite">Select a colored district to see its estimate.</p>
+      </section>
+      <section class="card">
+        <h2>Highest estimated rates</h2>
+        <p class="muted">Up to 10 mapped groups in the current selection.</p>
+        <div id="ranking"></div>
+      </section>
+    </div>
+    <section class="card notes">
+      <h2>How to read these estimates</h2>
+      <p>Police and administrative district boundaries differ. The crosswalk groups selected police districts against administrative populations. Name matches and provisional assignments are approximations. A group spanning multiple administrative districts shares one combined rate.</p>
+      <p>OpenDOSM describes the counts as actual crimes where a conviction was secured. Unreported crimes are absent. These estimates do not establish individual risk.</p>
+      <p>Sources <a href="https://open.dosm.gov.my/data-catalogue/crime_district">Crime</a> ·
+        <a href="https://open.dosm.gov.my/data-catalogue/population_district">Population</a> ·
+        <a href="https://github.com/dosm-malaysia/data-open/tree/main/datasets/geodata">Boundaries</a></p>
+      <p class="muted">PDRM and DOSM via OpenDOSM, CC BY 4.0. Boundaries are from DOSM under its Open Data License and have been simplified.</p>
+    </section>
+  </main>
+</body>
+</html>

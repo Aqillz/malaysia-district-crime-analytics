@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" role="img" aria-labelledby="title description">
+  <title id="title">District analytics pipeline</title>
+  <desc id="description">Official snapshots and a district crosswalk feed DuckDB and GeoPandas. Processed data feeds Streamlit and GitHub Pages.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#52707b"/>
+    </marker>
+  </defs>
+  <rect width="900" height="180" rx="16" fill="#f4f7f9"/>
+  <g fill="#fff" stroke="#b7cbd2" stroke-width="1.5">
+    <rect x="20" y="35" width="180" height="110" rx="12"/>
+    <rect x="245" y="35" width="180" height="110" rx="12"/>
+    <rect x="470" y="35" width="180" height="110" rx="12"/>
+    <rect x="695" y="35" width="185" height="110" rx="12" fill="#e4f3f0" stroke="#258a86"/>
+  </g>
+  <g fill="none" stroke="#52707b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M202 90H239"/><path d="M427 90H464"/><path d="M652 90H689"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#182c38">
+    <g font-weight="700" font-size="17">
+      <text x="110" y="68">Sources</text><text x="335" y="68">Transform</text>
+      <text x="560" y="68">Outputs</text><text x="787" y="68">Dashboards</text>
+    </g>
+    <g font-size="14" fill="#526875">
+      <text x="110" y="94">OpenDOSM data</text><text x="110" y="115">District crosswalk</text>
+      <text x="335" y="94">DuckDB SQL</text><text x="335" y="115">GeoPandas</text>
+      <text x="560" y="94">Parquet</text><text x="560" y="115">GeoJSON</text>
+      <text x="787" y="94">Streamlit</text><text x="787" y="115">GitHub Pages</text>
+    </g>
+  </g>
+</svg>

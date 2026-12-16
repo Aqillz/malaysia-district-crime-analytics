@@ -1,0 +1,17 @@
+{
+  "crime_district.parquet": {
+    "url": "https://storage.data.gov.my/publicsafety/crime_district.parquet",
+    "bytes": 29186,
+    "sha256": "ee34004b111aaeab254ac0e5b2f1d9569e1cae430b9756d80bdf6d4738d9586e"
+  },
+  "population_district.parquet": {
+    "url": "https://storage.dosm.gov.my/population/population_district.parquet",
+    "bytes": 264746,
+    "sha256": "456bca234306c740c523753c62630d409c8713c82cd94b596074a7ca3a024742"
+  },
+  "administrative_2_district.geojson": {
+    "url": "https://raw.githubusercontent.com/dosm-malaysia/data-open/main/datasets/geodata/administrative_2_district.geojson",
+    "bytes": 947755,
+    "sha256": "3edb1022b2de371bba6b7afb9802b6fc6d747c86dbcc40abf2374a9134f3c561"
+  }
+}

@@ -1,0 +1,158 @@
+police_state,police_district,admin_state,admin_districts,basis
+Johor,Batu Pahat,Johor,Batu Pahat,name_match
+Johor,Iskandar Puteri,Johor,Johor Bahru,provisional
+Johor,Johor Bahru Selatan,Johor,Johor Bahru,provisional
+Johor,Johor Bahru Utara,Johor,Johor Bahru,provisional
+Johor,Kluang,Johor,Kluang,name_match
+Johor,Kota Tinggi,Johor,Kota Tinggi,name_match
+Johor,Kulaijaya,Johor,Kulai,provisional
+Johor,Ledang,Johor,Tangkak,provisional
+Johor,Mersing,Johor,Mersing,name_match
+Johor,Muar,Johor,Muar,name_match
+Johor,Nusajaya,Johor,Johor Bahru,provisional
+Johor,Pontian,Johor,Pontian,name_match
+Johor,Segamat,Johor,Segamat,name_match
+Johor,Seri Alam,Johor,Johor Bahru,provisional
+Kedah,Baling,Kedah,Baling,name_match
+Kedah,Bandar Baharu,Kedah,Bandar Baharu,name_match
+Kedah,Kota Setar,Kedah,Kota Setar,name_match
+Kedah,Kuala Muda,Kedah,Kuala Muda,name_match
+Kedah,Kubang Pasu,Kedah,Kubang Pasu,name_match
+Kedah,Kulim,Kedah,Kulim,name_match
+Kedah,Langkawi,Kedah,Langkawi,name_match
+Kedah,Padang Terap,Kedah,Padang Terap,name_match
+Kedah,Pendang,Kedah,Pendang,name_match
+Kedah,Sik,Kedah,Sik,name_match
+Kedah,Yan,Kedah,Yan,name_match
+Kelantan,Bachok,Kelantan,Bachok,name_match
+Kelantan,Gua Musang,Kelantan,Gua Musang,name_match
+Kelantan,Jeli,Kelantan,Jeli,name_match
+Kelantan,Kota Bharu,Kelantan,Kota Bharu,name_match
+Kelantan,Kuala Krai,Kelantan,Kuala Krai,name_match
+Kelantan,Machang,Kelantan,Machang,name_match
+Kelantan,Pasir Mas,Kelantan,Pasir Mas,name_match
+Kelantan,Pasir Puteh,Kelantan,Pasir Puteh,name_match
+Kelantan,Tanah Merah,Kelantan,Tanah Merah,name_match
+Kelantan,Tumpat,Kelantan,Tumpat,name_match
+Melaka,Alor Gajah,Melaka,Alor Gajah,name_match
+Melaka,Jasin,Melaka,Jasin,name_match
+Melaka,Melaka Tengah,Melaka,Melaka Tengah,name_match
+Negeri Sembilan,Jelebu,Negeri Sembilan,Jelebu,name_match
+Negeri Sembilan,Jempol,Negeri Sembilan,Jempol,name_match
+Negeri Sembilan,Kuala Pilah,Negeri Sembilan,Kuala Pilah,name_match
+Negeri Sembilan,Nilai,Negeri Sembilan,Seremban,provisional
+Negeri Sembilan,Port Dickson,Negeri Sembilan,Port Dickson,name_match
+Negeri Sembilan,Rembau,Negeri Sembilan,Rembau,name_match
+Negeri Sembilan,Seremban,Negeri Sembilan,Seremban,name_match
+Negeri Sembilan,Tampin,Negeri Sembilan,Tampin,name_match
+Pahang,Bentong,Pahang,Bentong,name_match
+Pahang,Bera,Pahang,Bera,name_match
+Pahang,Cameron Highlands,Pahang,Cameron Highlands,name_match
+Pahang,Jerantut,Pahang,Jerantut,name_match
+Pahang,Kuala Lipis,Pahang,Lipis,provisional
+Pahang,Kuantan,Pahang,Kuantan,name_match
+Pahang,Maran,Pahang,Maran,name_match
+Pahang,Pekan,Pahang,Pekan,name_match
+Pahang,Raub,Pahang,Raub,name_match
+Pahang,Rompin,Pahang,Rompin,name_match
+Pahang,Temerloh,Pahang,Temerloh,name_match
+Perak,Batu Gajah,Perak,Kinta,provisional
+Perak,Gerik,Perak,Hulu Perak,provisional
+Perak,Hilir Perak,Perak,Hilir Perak,name_match
+Perak,Ipoh,Perak,Kinta,provisional
+Perak,Kampar,Perak,Kampar,name_match
+Perak,Kerian,Perak,Kerian,name_match
+Perak,Kuala Kangsar,Perak,Kuala Kangsar,name_match
+Perak,Manjung,Perak,Manjung,name_match
+Perak,Pengkalan Hulu,Perak,Hulu Perak,provisional
+Perak,Perak Tengah,Perak,Perak Tengah,name_match
+Perak,Selama,Perak,Selama,name_match
+Perak,Sungai Siput,Perak,Kuala Kangsar,provisional
+Perak,Taiping,Perak,Larut Dan Matang,provisional
+Perak,Tanjong Malim,Perak,Muallim,provisional
+Perak,Tapah,Perak,Batang Padang,provisional
+Perlis,Arau,Perlis,Perlis,provisional
+Perlis,Kangar,Perlis,Perlis,provisional
+Perlis,Padang Besar,Perlis,Perlis,provisional
+Pulau Pinang,Barat Daya,Pulau Pinang,Barat Daya,name_match
+Pulau Pinang,Seberang Perai Selatan,Pulau Pinang,Seberang Perai Selatan,name_match
+Pulau Pinang,Seberang Perai Tengah,Pulau Pinang,Seberang Perai Tengah,name_match
+Pulau Pinang,Seberang Perai Utara,Pulau Pinang,Seberang Perai Utara,name_match
+Pulau Pinang,Timur Laut,Pulau Pinang,Timur Laut,name_match
+Sabah,Beaufort,Sabah,Beaufort,name_match
+Sabah,Beluran,Sabah,Beluran,name_match
+Sabah,Keningau,Sabah,Keningau,name_match
+Sabah,Kota Belud,Sabah,Kota Belud,name_match
+Sabah,Kota Kinabalu,Sabah,Kota Kinabalu,name_match
+Sabah,Kota Kinabatangan,Sabah,Kinabatangan,provisional
+Sabah,Kota Marudu,Sabah,Kota Marudu,name_match
+Sabah,Kudat,Sabah,Kudat,name_match
+Sabah,Kunak,Sabah,Kunak,name_match
+Sabah,Lahad Datu,Sabah,Lahad Datu,name_match
+Sabah,Papar,Sabah,Papar,name_match
+Sabah,Penampang,Sabah,Penampang,name_match
+Sabah,Ranau,Sabah,Ranau,name_match
+Sabah,Sandakan,Sabah,Sandakan,name_match
+Sabah,Semporna,Sabah,Semporna,name_match
+Sabah,Sipitang,Sabah,Sipitang,name_match
+Sabah,Tawau,Sabah,Tawau,name_match
+Sabah,Tenom,Sabah,Tenom,name_match
+Sabah,Tuaran,Sabah,Tuaran,name_match
+Sabah,W.P. Labuan,W.P. Labuan,W.P. Labuan,provisional
+Sarawak,Bau,Sarawak,Bau,name_match
+Sarawak,Belaga,Sarawak,Belaga,name_match
+Sarawak,Betong,Sarawak,Betong,name_match
+Sarawak,Bintulu,Sarawak,Bintulu,name_match
+Sarawak,Dalat,Sarawak,Dalat,name_match
+Sarawak,Julau,Sarawak,Julau,name_match
+Sarawak,Kanowit,Sarawak,Kanowit,name_match
+Sarawak,Kapit,Sarawak,Kapit,name_match
+Sarawak,Kota Samarahan,Sarawak,Samarahan,provisional
+Sarawak,Kuching,Sarawak,Kuching,name_match
+Sarawak,Lawas,Sarawak,Lawas,name_match
+Sarawak,Limbang,Sarawak,Limbang,name_match
+Sarawak,Lubok Antu,Sarawak,Lubok Antu,name_match
+Sarawak,Lundu,Sarawak,Lundu,name_match
+Sarawak,Marudi,Sarawak,Marudi,name_match
+Sarawak,Matu Daro,Sarawak,Daro|Matu,provisional
+Sarawak,Meradong,Sarawak,Maradong,provisional
+Sarawak,Miri,Sarawak,Miri,name_match
+Sarawak,Mukah,Sarawak,Mukah,name_match
+Sarawak,Padawan,Sarawak,Kuching,provisional
+Sarawak,Saratok,Sarawak,Saratok,name_match
+Sarawak,Sarikei,Sarawak,Sarikei,name_match
+Sarawak,Serian,Sarawak,Serian,name_match
+Sarawak,Sibu,Sarawak,Sibu,name_match
+Sarawak,Simunjan,Sarawak,Simunjan,name_match
+Sarawak,Song,Sarawak,Song,name_match
+Sarawak,Sri Aman,Sarawak,Sri Aman,name_match
+Sarawak,Tatau,Sarawak,Tatau,name_match
+Selangor,Ampang Jaya,Selangor,Ulu Langat,provisional
+Selangor,Gombak,Selangor,Gombak,name_match
+Selangor,Hulu Selangor,Selangor,Ulu Selangor,provisional
+Selangor,Kajang,Selangor,Ulu Langat,provisional
+Selangor,Klang Selatan,Selangor,Klang,provisional
+Selangor,Klang Utara,Selangor,Klang,provisional
+Selangor,Kuala Langat,Selangor,Kuala Langat,name_match
+Selangor,Kuala Selangor,Selangor,Kuala Selangor,name_match
+Selangor,Petaling Jaya,Selangor,Petaling,provisional
+Selangor,Sabak Bernam,Selangor,Sabak Bernam,name_match
+Selangor,Sepang,Selangor,Sepang,name_match
+Selangor,Serdang,Selangor,Petaling,provisional
+Selangor,Sg. Buloh,Selangor,Petaling,provisional
+Selangor,Shah Alam,Selangor,Petaling,provisional
+Selangor,Subang Jaya,Selangor,Petaling,provisional
+Selangor,Sungai Buloh,Selangor,Petaling,provisional
+Terengganu,Besut,Terengganu,Besut,name_match
+Terengganu,Dungun,Terengganu,Dungun,name_match
+Terengganu,Hulu Terengganu,Terengganu,Hulu Terengganu,name_match
+Terengganu,Kemaman,Terengganu,Kemaman,name_match
+Terengganu,Kuala Terengganu,Terengganu,Kuala Terengganu,name_match
+Terengganu,Marang,Terengganu,Marang,name_match
+Terengganu,Setiu,Terengganu,Setiu,name_match
+W.P. Kuala Lumpur,Brickfields,W.P. Kuala Lumpur,W.P. Kuala Lumpur,provisional
+W.P. Kuala Lumpur,Cheras,W.P. Kuala Lumpur,W.P. Kuala Lumpur,provisional
+W.P. Kuala Lumpur,Dang Wangi,W.P. Kuala Lumpur,W.P. Kuala Lumpur,provisional
+W.P. Kuala Lumpur,Sentul,W.P. Kuala Lumpur,W.P. Kuala Lumpur,provisional
+W.P. Kuala Lumpur,W.P. Putrajaya,W.P. Putrajaya,W.P. Putrajaya,provisional
+W.P. Kuala Lumpur,Wangsa Maju,W.P. Kuala Lumpur,W.P. Kuala Lumpur,provisional
