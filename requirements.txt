@@ -25,7 +25,7 @@ pillow==12.3.0
 plotly==6.5.0
 pluggy==1.7.0
 protobuf==6.33.6
-pyarrow==21.0.0
+pyarrow==26.0.1
 pydeck==0.9.4
 Pygments==2.21.0
 pyogrio==0.13.0
