@@ -21,7 +21,7 @@ narwhals==2.31.0
 numpy==2.3.4
 packaging==25.0
 pandas==2.3.3
-pillow==12.3.0
+pillow==13.0.0
 plotly==6.5.0
 pluggy==1.7.0
 protobuf==6.33.6
